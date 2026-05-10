@@ -463,6 +463,7 @@ input, select, textarea {
 		font-size: 4rem;
 		line-height: 1.1;
 		margin: 0 0 2rem 0;
+		padding-right: 1;
 	}
 
 	h2 {
@@ -5037,6 +5038,15 @@ input, select, textarea {
     text-align: center;
     word-spacing: 2px;
     letter-spacing: 1px;
+
+}
+@media screen and (max-width: 736px) {
+
+    .pixel {
+        font-size: 2rem;
+        line-height: 1.1;
+       
+    }
 
 }
 .reviews-section {
